@@ -1,6 +1,6 @@
 QSR INVENTORY MISMATCH AND ROOT CAUSE REPORT
 =================================================================
-Report generated: 2026-12-15 15:57:33.655586
+Report generated: 2026-12-15 17:04:24.971100
 Total items analysed: 4
 
 

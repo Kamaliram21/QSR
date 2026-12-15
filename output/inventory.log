@@ -100,3 +100,25 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\KamaliRamach
 2026-12-15 15:57:33,654 - WARNING - Delivery discrepancy for Cooking_Oil: Delivery D004 not found as an incoming transaction.
 2026-12-15 15:57:33,656 - INFO - Inventory report generated successfully.
 2026-12-15 15:57:33,657 - INFO - Inventory analysis completed successfully.
+2026-12-15 17:04:24,923 - INFO - Inventory analysis started.
+2026-12-15 17:04:24,954 - INFO - Processing inventory item: Cheese
+2026-12-15 17:04:24,954 - WARNING - Transaction detail mismatch: T003
+2026-12-15 17:04:24,955 - INFO - Cheese expected stock: 165
+2026-12-15 17:04:24,955 - WARNING - Unusual daily consumption for Cheese: 85, Z-score: 21.21
+2026-12-15 17:04:24,955 - WARNING - Unrecorded wastage for Cheese: 10
+2026-12-15 17:04:24,955 - WARNING - Sales/usage discrepancy for Cheese: 2026-12-01: Recorded outgoing 50 exceeds expected usage 45.
+2026-12-15 17:04:24,955 - WARNING - Sales/usage discrepancy for Cheese: 2026-12-02: Expected usage 95, recorded outgoing 85. Possible missing usage: 10.
+2026-12-15 17:04:24,957 - INFO - Processing inventory item: Burger_Buns
+2026-12-15 17:04:24,957 - INFO - Burger_Buns expected stock: 280
+2026-12-15 17:04:24,958 - WARNING - Unusual daily consumption for Burger_Buns: 120, Z-score: 0.00
+2026-12-15 17:04:24,966 - INFO - Processing inventory item: Chicken
+2026-12-15 17:04:24,966 - INFO - Chicken expected stock: 130
+2026-12-15 17:04:24,966 - WARNING - Unusual daily consumption for Chicken: 70, Z-score: 0.00
+2026-12-15 17:04:24,967 - WARNING - Unrecorded wastage for Chicken: 8
+2026-12-15 17:04:24,967 - WARNING - Sales/usage discrepancy for Chicken: 2026-12-02: Expected usage 75, recorded outgoing 70. Possible missing usage: 5.
+2026-12-15 17:04:24,968 - INFO - Processing inventory item: Cooking_Oil
+2026-12-15 17:04:24,968 - WARNING - Missing system transaction: T008
+2026-12-15 17:04:24,968 - INFO - Cooking_Oil expected stock: 100
+2026-12-15 17:04:24,969 - WARNING - Delivery discrepancy for Cooking_Oil: Delivery D004 not found as an incoming transaction.
+2026-12-15 17:04:24,973 - INFO - Inventory report generated successfully.
+2026-12-15 17:04:24,976 - INFO - Inventory analysis completed successfully.
