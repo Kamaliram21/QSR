@@ -1,0 +1,4 @@
+item,date,quantity,reason,recorded_in_system
+Cheese,2026-12-02,10,Food preparation wastage,NO
+Burger_Buns,2026-12-02,5,Damaged during handling,YES
+Chicken,2026-12-02,8,Spoilage,NO

@@ -1,0 +1,5 @@
+delivery_id,transaction_id,item,quantity,date
+D001,T001,Cheese,100,2026-12-01
+D002,T004,Burger_Buns,100,2026-12-01
+D003,T006,Chicken,50,2026-12-01
+D004,D004TX,Cooking_Oil,20,2026-12-02

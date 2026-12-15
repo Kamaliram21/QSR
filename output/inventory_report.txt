@@ -1,0 +1,235 @@
+QSR INVENTORY MISMATCH AND ROOT CAUSE REPORT
+=================================================================
+Report generated: 2026-12-15 15:57:33.655586
+Total items analysed: 4
+
+
+ITEM: Cheese
+-------------------------------------------------------
+
+STOCK ANALYSIS
+Opening stock: 200
+Incoming stock: 100
+Outgoing stock: 135
+Expected stock: 165
+Physical stock: 165
+Stock difference: 0
+
+TRANSACTION ANALYSIS
+Duplicate IDs: []
+Missing IDs: []
+Unverified IDs: []
+Transaction mismatches: ['T003']
+
+CONSUMPTION ANALYSIS
+Normal daily consumption: 25
+Maximum recorded daily consumption: 85
+Historical mean consumption: 22.35
+Historical standard deviation: 2.95
+Calculated Z-score: 21.21
+Unusual consumption: True
+
+WASTAGE AND SPOILAGE ANALYSIS
+Total recorded wastage: 10
+Unrecorded wastage: 10
+Spoiled/damaged quantity: 0
+
+DELIVERY ANALYSIS
+No delivery discrepancies detected.
+
+SALES AND PREPARATION ANALYSIS
+- 2026-12-01: Recorded outgoing 50 exceeds expected usage 45.
+- 2026-12-02: Expected usage 95, recorded outgoing 85. Possible missing usage: 10.
+
+POSSIBLE ROOT CAUSES
+- Transaction quantities, dates or types differ from verified reference records.
+- 10 units of wastage were not recorded in the inventory system.
+- Sales/preparation usage differs from recorded outgoing stock.
+- Daily consumption exceeds the historical 95th-percentile threshold.
+
+QSR INDUSTRY CHECKLIST
+- Check ingredient usage during food preparation.
+- Verify recipe quantities and kitchen wastage.
+- Inspect expired and damaged food ingredients.
+
+RECOMMENDED ACTIONS
+- Verify system transactions against source records.
+- Verify wastage, spoilage and damaged stock records.
+- Compare sales records, recipes and ingredient usage.
+- Investigate unusually high daily consumption.
+- Compare ingredient consumption with restaurant sales.
+
+RISK CLASSIFICATION
+Risk Level: HIGH
+
+
+ITEM: Burger_Buns
+-------------------------------------------------------
+
+STOCK ANALYSIS
+Opening stock: 300
+Incoming stock: 100
+Outgoing stock: 120
+Expected stock: 280
+Physical stock: 280
+Stock difference: 0
+
+TRANSACTION ANALYSIS
+Duplicate IDs: []
+Missing IDs: []
+Unverified IDs: []
+Transaction mismatches: []
+
+CONSUMPTION ANALYSIS
+Normal daily consumption: 30
+Maximum recorded daily consumption: 120
+Historical mean consumption: 21.00
+Historical standard deviation: 0.00
+Calculated Z-score: 0.00
+Unusual consumption: True
+
+WASTAGE AND SPOILAGE ANALYSIS
+Total recorded wastage: 5
+Unrecorded wastage: 0
+Spoiled/damaged quantity: 5
+
+DELIVERY ANALYSIS
+No delivery discrepancies detected.
+
+SALES AND PREPARATION ANALYSIS
+No sales/usage discrepancies detected.
+
+POSSIBLE ROOT CAUSES
+- 5 units were reported as spoiled, expired or damaged.
+- Daily consumption exceeds the historical 95th-percentile threshold.
+
+QSR INDUSTRY CHECKLIST
+- Check ingredient usage during food preparation.
+- Verify recipe quantities and kitchen wastage.
+- Inspect expired and damaged food ingredients.
+
+RECOMMENDED ACTIONS
+- Verify wastage, spoilage and damaged stock records.
+- Investigate unusually high daily consumption.
+- Compare ingredient consumption with restaurant sales.
+
+RISK CLASSIFICATION
+Risk Level: HIGH
+
+
+ITEM: Chicken
+-------------------------------------------------------
+
+STOCK ANALYSIS
+Opening stock: 150
+Incoming stock: 50
+Outgoing stock: 70
+Expected stock: 130
+Physical stock: 130
+Stock difference: 0
+
+TRANSACTION ANALYSIS
+Duplicate IDs: []
+Missing IDs: []
+Unverified IDs: []
+Transaction mismatches: []
+
+CONSUMPTION ANALYSIS
+Normal daily consumption: 20
+Maximum recorded daily consumption: 70
+Historical mean consumption: 21.00
+Historical standard deviation: 0.00
+Calculated Z-score: 0.00
+Unusual consumption: True
+
+WASTAGE AND SPOILAGE ANALYSIS
+Total recorded wastage: 8
+Unrecorded wastage: 8
+Spoiled/damaged quantity: 8
+
+DELIVERY ANALYSIS
+No delivery discrepancies detected.
+
+SALES AND PREPARATION ANALYSIS
+- 2026-12-02: Expected usage 75, recorded outgoing 70. Possible missing usage: 5.
+
+POSSIBLE ROOT CAUSES
+- 8 units of wastage were not recorded in the inventory system.
+- 8 units were reported as spoiled, expired or damaged.
+- Sales/preparation usage differs from recorded outgoing stock.
+- Daily consumption exceeds the historical 95th-percentile threshold.
+
+QSR INDUSTRY CHECKLIST
+- Check ingredient usage during food preparation.
+- Verify recipe quantities and kitchen wastage.
+- Inspect expired and damaged food ingredients.
+
+RECOMMENDED ACTIONS
+- Verify wastage, spoilage and damaged stock records.
+- Compare sales records, recipes and ingredient usage.
+- Investigate unusually high daily consumption.
+- Compare ingredient consumption with restaurant sales.
+
+RISK CLASSIFICATION
+Risk Level: HIGH
+
+
+ITEM: Cooking_Oil
+-------------------------------------------------------
+
+STOCK ANALYSIS
+Opening stock: 100
+Incoming stock: 0
+Outgoing stock: 0
+Expected stock: 100
+Physical stock: 90
+Stock difference: -10
+
+TRANSACTION ANALYSIS
+Duplicate IDs: []
+Missing IDs: ['T008']
+Unverified IDs: []
+Transaction mismatches: []
+
+CONSUMPTION ANALYSIS
+Normal daily consumption: 10
+Maximum recorded daily consumption: 0
+Historical mean consumption: 24.00
+Historical standard deviation: 0.00
+Calculated Z-score: 0.00
+Unusual consumption: False
+
+WASTAGE AND SPOILAGE ANALYSIS
+Total recorded wastage: 0
+Unrecorded wastage: 0
+Spoiled/damaged quantity: 0
+
+DELIVERY ANALYSIS
+- Delivery D004 not found as an incoming transaction.
+
+SALES AND PREPARATION ANALYSIS
+No sales/usage discrepancies detected.
+
+POSSIBLE ROOT CAUSES
+- Physical stock is lower than system stock. A stock shortage exists.
+- Missing outgoing or incoming transactions may have caused incorrect stock records.
+- Supplier delivery records do not completely match incoming inventory transactions.
+- 10 units remain unexplained after accounting for unrecorded wastage. Further investigation is required.
+
+QSR INDUSTRY CHECKLIST
+- Check ingredient usage during food preparation.
+- Verify recipe quantities and kitchen wastage.
+- Inspect expired and damaged food ingredients.
+
+RECOMMENDED ACTIONS
+- Perform a second physical stock count.
+- Verify system transactions against source records.
+- Check supplier invoices and delivery documents.
+- Investigate unexplained stock shortages.
+- Compare ingredient consumption with restaurant sales.
+
+RISK CLASSIFICATION
+Risk Level: HIGH
+
+
+END OF REPORT

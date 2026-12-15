@@ -1,0 +1,9 @@
+id,item,type,qty,date
+T001,Cheese,IN,100,2026-12-01
+T002,Cheese,OUT,50,2026-12-01
+T003,Cheese,OUT,100,2026-12-02
+T004,Burger_Buns,IN,100,2026-12-01
+T005,Burger_Buns,OUT,120,2026-12-02
+T006,Chicken,IN,50,2026-12-01
+T007,Chicken,OUT,70,2026-12-02
+T008,Cooking_Oil,OUT,10,2026-12-02

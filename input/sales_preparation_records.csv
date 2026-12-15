@@ -1,0 +1,5 @@
+item,date,expected_usage
+Cheese,2026-12-01,45
+Cheese,2026-12-02,95
+Burger_Buns,2026-12-02,120
+Chicken,2026-12-02,75
